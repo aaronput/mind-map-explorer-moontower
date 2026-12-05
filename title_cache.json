@@ -409,6 +409,11 @@
     "subtitle": "Friends,",
     "title": "a talk I gave at a quant bootcamp"
   },
+  "a-talk-i-gave-at-the-arbor-bootcamp": {
+    "fetched": "2026-12-05T02:41:52Z",
+    "subtitle": "Ed Thorp is 94. I gave a talk at Arbor Bootcamp a year ago, and there\u2019s a section where I talk about his friendship with WEB as Ed wrote about it. Their styles were totally different, almost in opposition, and they both immediately recognized the other was a genius. They met when they were 36 \u2026 Continue reading a talk I gave at the Arbor Bootcamp \u2192",
+    "title": "a talk I gave at the Arbor Bootcamp"
+  },
   "a-terminator-hunts-for-idio": {
     "fetched": "2026-07-16T17:45:17Z",
     "subtitle": "Moontower Munchies #40",
@@ -2149,6 +2154,11 @@
     "subtitle": "Moontower Munchies #11",
     "title": "House Rugged"
   },
+  "how-a-7th-grader-could-derive-the": {
+    "fetched": "2026-12-05T02:41:50Z",
+    "subtitle": "Friends,",
+    "title": "how a 7th-grader could derive the vol drag term"
+  },
   "how-a-high-implied-vol-can-be-cheap": {
     "fetched": "2026-07-16T16:07:13Z",
     "subtitle": "EWY, the South Korea ETF, was an interesting source of disagreement in our Discord about whether the vol was expensive or not. This is the IV vs trailing RV: Based on realized vol calcs using daily sampling, IV approaching 50% looks rich. But EWY had been grinding up since the beginning of the year. (It \u2026 Continue reading how a high implied vol can be cheap \u2192",
@@ -2893,6 +2903,11 @@
     "fetched": "2026-12-03T03:56:54Z",
     "subtitle": "Moontower #338",
     "title": "knowledge you rent verse own"
+  },
+  "knowledge-you-rent-versus-own": {
+    "fetched": "2026-12-05T02:41:56Z",
+    "subtitle": "Yinh and I started our Thanksgiving morning at the gym. A couple months ago I started doing a workout that her IG feed says is called the \u201chot girl walk\u201d. 30 minutes of 3.0 speed at a 12.0 incline. It works up a sweat, but it\u2019s also not bouncy, so I can watch a video \u2026 Continue reading knowledge you rent versus own \u2192",
+    "title": "knowledge you rent versus own"
   },
   "late-bloomer": {
     "fetched": "2026-07-16T18:47:16Z",
@@ -4659,6 +4674,11 @@
     "subtitle": "In this issue: Taking enough risk ANT, fwiw Making sense of returns Statistically significant Friends, Before we get to the Money Angle meat, I want to share a thought that\u2019s been swinging through the vines in my skull. A little background. About every 6 weeks for the past 5 years or so I grab dinner \u2026 Continue reading Moontower #337 \u2192",
     "title": "Moontower #337"
   },
+  "moontower-338": {
+    "fetched": "2026-12-05T02:41:54Z",
+    "subtitle": "In this issue: knowledge you rent versus own my thoughts on the market if you insist vol affects the strike, not the payoff Friends, Yinh and I started our Thanksgiving morning at the gym. A couple months ago I started doing a workout that her IG feed says is called the \u201chot girl walk\u201d. 30 \u2026 Continue reading Moontower #338 \u2192",
+    "title": "Moontower #338"
+  },
   "moontower-34": {
     "fetched": "2026-07-16T17:56:40Z",
     "subtitle": "Friends, Homeownership is a fetish. Americans buy\u00a0homes that are about 4.5x their household income which is about 33% more than they spent when our parents were forming households in the 70s and 80s. The\u00a0trend\u00a0looks like it started exactly\u00a0a generation ago.\u00a0 Why? I could speculate uncritically \u2014 lower interest rates, wealth effects, more square footage per \u2026 Continue reading Moontower #34 \u2192",
@@ -5228,6 +5248,11 @@
     "fetched": "2026-07-16T17:58:55Z",
     "subtitle": "My good friends\u2019 son recently turned 13. He was allowed to get an IG account for his birthday. My friend shared my guidelines for social media with him. 1. Be kind 2. Be useful 3. Give people the benefit of the doubt These rules are Twitter-centric especially #3 which makes allowances for the 280-character limit \u2026 Continue reading My Simple Rules For Social Media \u2192",
     "title": "My Simple Rules For Social Media"
+  },
+  "my-thoughts-on-the-market-if-you-insist": {
+    "fetched": "2026-12-05T02:41:58Z",
+    "subtitle": "If you must ask\u2026 Over this holiday week, a neighbor, my mom, and an in-law all asked me what\u2019s going on with the market. This is not my lane now and not even when I used to trade tens of thousands of options a day. Nobody then and nobody now pays me for that. So \u2026 Continue reading my thoughts on the market if you insist \u2192",
+    "title": "my thoughts on the market if you insist"
   },
   "myelination": {
     "fetched": "2026-07-16T18:33:58Z",
@@ -7693,6 +7718,11 @@
     "fetched": "2026-07-16T18:35:04Z",
     "subtitle": "Here\u2019s an FYI that reinforces a lot of moontower 2025 writing on option synthetic futures. This is from my IBKR screens from 10/22: Spot VIX was 18.4 I highlighted the March VIX future. It had a mid-market of\u00a021.725 The ATM strike for options on VIX expiring in March is 22. The combo or price of \u2026 Continue reading VIX futures vs VIX synthetic futures \u2192",
     "title": "VIX futures vs VIX synthetic futures"
+  },
+  "vol-affects-the-strike-not-the-payoff": {
+    "fetched": "2026-12-05T02:41:59Z",
+    "subtitle": "I want to share a clarification that affects the calculation below our Verticals Workflow in Moontower because it\u2019s broadly educational option theory. The underlying question: If vol goes up, does a vertical spread set 1 standard deviation out of the money pay higher odds? No. Vol just determines where the 1 SD strike is. If \u2026 Continue reading vol affects the strike, not the payoff \u2192",
+    "title": "vol affects the strike, not the payoff"
   },
   "vol-drag-is-misunderstood-until-now": {
     "fetched": "2026-07-16T18:37:04Z",
