@@ -7729,6 +7729,11 @@
     "subtitle": "I want to share a clarification that affects the calculation below our Verticals Workflow in Moontower because it\u2019s broadly educational option theory. The underlying question: If vol goes up, does a vertical spread set 1 standard deviation out of the money pay higher odds? No. Vol just determines where the 1 SD strike is. If \u2026 Continue reading vol affects the strike, not the payoff \u2192",
     "title": "vol affects the strike, not the payoff"
   },
+  "vol-drag-in-the-wild-when-2-is-right": {
+    "fetched": "2026-12-12T21:16:04Z",
+    "subtitle": "Friends,",
+    "title": "vol drag in the wild: when \u03c3\u00b2/2 is right and when it isn't"
+  },
   "vol-drag-is-misunderstood-until-now": {
     "fetched": "2026-07-16T18:37:04Z",
     "subtitle": "Yesterday, we (yet again) discussed the topic of how vol drag affects the skewness of a return distribution. In particular it shifts the median return lower. The thread I wrote bounced all around the internet but like a nerdy game of telephone the message is suffering from major info loss as it gets passed on. \u2026 Continue reading Vol drag is misunderstood\u2026until now \u2192",
@@ -7947,6 +7952,11 @@
   "what-i-want-my-kids-to-know": {
     "fetched": "2026-07-16T16:06:05Z",
     "subtitle": "I went to Catholic school for K-12. Public schools were less than good where I grew up. My kids go to public school. The K-8 schools here are fine. Better than where I was raised but still nothing special. The biggest difference is demographics. This is an upper-class area, the student body on average has \u2026 Continue reading what I want my kids to know \u2192",
+    "title": "what I want my kids to know"
+  },
+  "what-i-want-my-kids-to-know-db5": {
+    "fetched": "2026-12-12T21:16:06Z",
+    "subtitle": "Munchies #178",
     "title": "what I want my kids to know"
   },
   "what-if-the-singularity-trade-cracks": {
